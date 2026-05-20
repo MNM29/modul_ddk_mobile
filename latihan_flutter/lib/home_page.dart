@@ -6,9 +6,9 @@ class HomePage extends StatelessWidget {
   // Data dummy untuk grid favorit
   final List<Map<String, String>> _favorites = const [
     {'title': 'Zzz', 'image': 'https://picsum.photos/seed/1/100'},
-    {'title': 'Tulus', 'image': 'https://picsum.photos/seed/2/100'},
-    {'title': 'arduino solid', 'image': 'https://picsum.photos/seed/3/100'},
     {'title': 'N', 'image': 'https://picsum.photos/seed/4/100'},
+    {'title': 'arduino solid', 'image': 'https://picsum.photos/seed/3/100'},
+    {'title': 'Tulus', 'image': 'https://picsum.photos/seed/2/100'},
     {
       'title': 'Untuk Dunia, Cinta, dan Kotornya',
       'image': 'https://picsum.photos/seed/5/100',
@@ -54,7 +54,7 @@ class HomePage extends StatelessWidget {
               const SizedBox(height: 8),
               _buildRecentlyPlayed(),
               const SizedBox(height: 28),
-              _buildSectionTitle('Baru saja didengar'),
+              _buildSectionTitle('Baru diputar'),
               const SizedBox(height: 12),
               _buildRecentlyHeard(),
               const SizedBox(height: 100),
@@ -252,7 +252,7 @@ class HomePage extends StatelessWidget {
                 ),
                 const SizedBox(height: 6),
                 Text(
-                  'Album ${index + 1}',
+                  'Playlist ${index + 1}',
                   style: const TextStyle(fontSize: 13, color: Colors.white),
                   overflow: TextOverflow.ellipsis,
                 ),
