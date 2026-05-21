@@ -3,7 +3,6 @@ import 'package:flutter/material.dart';
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
 
-  // Data dummy untuk grid favorit
   final List<Map<String, String>> _favorites = const [
     {'title': 'Zzz', 'image': 'https://picsum.photos/seed/1/100'},
     {'title': 'N', 'image': 'https://picsum.photos/seed/4/100'},
@@ -18,7 +17,6 @@ class HomePage extends StatelessWidget {
     {'title': 'Chrisye', 'image': 'https://picsum.photos/seed/8/100'},
   ];
 
-  // Data dummy untuk list lagu
   final List<Map<String, String>> _recentTracks = const [
     {
       'title': 'Pikiran Yang Matang',
@@ -66,9 +64,8 @@ class HomePage extends StatelessWidget {
     );
   }
 
-  // ───────────────────────────────────────────
-  // HEADER: avatar + filter chips
-  // ───────────────────────────────────────────
+  // Header : avatar + filter chips
+
   Widget _buildHeader() {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
@@ -107,9 +104,7 @@ class HomePage extends StatelessWidget {
     );
   }
 
-  // ───────────────────────────────────────────
-  // GRID 2 KOLOM: playlist / artis favorit
-  // ───────────────────────────────────────────
+  // Grid 2 kolom : playlist / artis favorit
   Widget _buildFavoriteGrid() {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 12),
@@ -166,9 +161,7 @@ class HomePage extends StatelessWidget {
     );
   }
 
-  // ───────────────────────────────────────────
-  // SECTION TITLE
-  // ───────────────────────────────────────────
+  // Section title
   Widget _buildSectionTitle(String title) {
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 16),
@@ -183,9 +176,7 @@ class HomePage extends StatelessWidget {
     );
   }
 
-  // ───────────────────────────────────────────
-  // LIST VERTIKAL: sering diputar
-  // ───────────────────────────────────────────
+  // List vertical : sering diputar
   Widget _buildRecentlyPlayed() {
     return ListView.builder(
       shrinkWrap: true,
